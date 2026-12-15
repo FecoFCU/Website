@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<!--[if IE 6]>
+<html id="ie6" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if IE 7]>
+<html id="ie7" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if IE 8]>
+<html id="ie8" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if !(IE 6) | !(IE 7) | !(IE 8)  ]><!-->
+<html dir="ltr" lang="en-US">
+<!--<![endif]-->
+
+<!-- Ensure HTMl5 elements display ok in IE below 9 -->
+<!--[if lt IE 9]>
+<script src="js/html5shiv.js"></script>
+<![endif]-->
+
+<!-- Enable Media Queries in IE below 9 -->
+<!--[if lt IE 9]>
+	<script src="js/css3-mediaqueries.js"></script>
+<![endif]-->
+
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="NOODP">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Combustion Air Control on Gasification Plants | Case Study | IPT</title>
+
+<link rel="canonical" href="https://iptengineering.com/case-study-gasification-air-control.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="IPT Engineering Ltd">
+<meta property="og:title" content="Combustion Air Control on Gasification Plants | Case Study | IPT">
+<meta property="og:description" content="Case study: inspecting Beck actuators on combustion air dampers at four UK energy from waste gasification plants. The drives were all good; the installations often were not.">
+<meta property="og:url" content="https://iptengineering.com/case-study-gasification-air-control.html">
+<meta property="og:image" content="https://iptengineering.com/images/case-studies/gasification-drive-mounted-low.jpg">
+<meta property="og:locale" content="en_GB">
+<meta name="description" content="Case study: inspecting Beck actuators on combustion air dampers at four UK energy from waste gasification plants. The drives were all good; the installations often were not." />
+
+<!-- Favicon -->
+<link rel="shortcut icon" href="/favicon.ico">
+<!-- For non-Retina iPhone, iPod Touch, and Android 2.1+ devices: -->
+<link rel="apple-touch-icon-precomposed" href="apple-touch-icon-precomposed.png">
+
+<!-- Main Page Styles -->
+<link media="screen" rel="stylesheet" href="css/Styles.css"/>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0T3V1556WY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-0T3V1556WY');
+function iptLead(m){try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:'Enquiry: '+m+' '+location.pathname,title:'Enquiry ('+m+') from '+location.pathname,event:true});}catch(x){}}
+document.addEventListener('click',function(e){if(e.defaultPrevented)return;var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';var m=/^mailto:/i.test(h)?'email':/^tel:/i.test(h)?'phone':/wa\.me\//i.test(h)?'whatsapp':'';if(m){gtag('event','generate_lead',{method:m,link_text:(a.textContent||'').trim().slice(0,60)});iptLead(m);}});
+</script>
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-K8CNHXM');</script>
+<!-- End Google Tag Manager -->
+
+
+<link media="screen" rel="stylesheet" href="css/menu-dropdown.css"/>
+<style>
+.cs-pair,.cs-grid{display:grid;gap:16px;margin:24px 0 8px}
+.cs-pair{grid-template-columns:1fr 1fr}
+.cs-grid{grid-template-columns:repeat(3,1fr)}
+.cs-fig{margin:0;background:#fff;border:1px solid #e3e6ea}
+.cs-fig img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.cs-grid.wide .cs-fig img,.cs-pair.wide .cs-fig img{aspect-ratio:4/3}
+.cs-fig figcaption,.cs-card p,.cs-card .cs-more,.cs-tag{font-family:'Open Sans',sans-serif}
+.cs-fig figcaption{padding:10px 12px;font-size:.9em;line-height:1.4;color:#44505e}
+.cs-tag{display:inline-block;font-size:.75em;font-weight:bold;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;margin-right:6px;color:#fff;background:#036}
+.cs-tag.before{background:#7a6a58}
+.cs-results li{margin:.4em 0}
+.cs-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin-top:24px}
+.cs-card{display:block;background:#fff;border:1px solid #e3e6ea;text-decoration:none;color:inherit}
+.cs-card img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
+.cs-card .cs-card-body{padding:16px 18px 20px}
+.cs-card h3{margin:0 0 8px;color:#036}
+.cs-card p{line-height:1.5;color:#44505e}
+.cs-card .cs-more{display:inline-block;margin-top:10px;color:#036;font-weight:bold}
+.cs-card:hover{border-color:#036}
+@media (max-width:700px){.cs-grid{grid-template-columns:1fr 1fr}.cs-pair{gap:10px}}
+@media (max-width:440px){.cs-grid{grid-template-columns:1fr}}
+.cs-plants{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:24px 0}
+.cs-plant{background:#fff;border:1px solid #e3e6ea;padding:16px 18px;font-family:'Open Sans',sans-serif;color:#44505e;line-height:1.5}
+.cs-plant h4{margin:0 0 6px}
+.cs-plant .cs-rating{font-weight:bold;color:#036;margin-bottom:8px}
+.cs-plant p{margin:0 0 8px}
+.cs-plant p:last-child{margin:0}
+.cs-plant strong,.cs-results strong{font-weight:700}
+</style>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "Lost in the Linkage: Combustion Air Control on UK Gasification Plants", "description": "Case study: inspecting Beck actuators on combustion air dampers at four UK energy from waste gasification plants. The drives were all good; the installations often were not.", "image": "https://iptengineering.com/images/case-studies/gasification-drive-mounted-low.jpg", "author": {"@type": "Organization", "name": "IPT Engineering Ltd", "url": "https://iptengineering.com/"}, "publisher": {"@type": "Organization", "name": "IPT Engineering Ltd", "url": "https://iptengineering.com/", "logo": {"@type": "ImageObject", "url": "https://iptengineering.com/images/logo.png"}}, "mainEntityOfPage": "https://iptengineering.com/case-study-gasification-air-control.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://iptengineering.com/"}, {"@type": "ListItem", "position": 2, "name": "Case Studies", "item": "https://iptengineering.com/case-studies.html"}, {"@type": "ListItem", "position": 3, "name": "Lost in the Linkage: Combustion Air Control on UK Gasification Plants", "item": "https://iptengineering.com/case-study-gasification-air-control.html"}]}]</script>
+</head>
+
+<body>
+
+<!-- Header -->
+<div id="header">
+  <div id="header-wrapper">
+  
+    <!-- Logo -->
+	<div id="logo">
+	  <a title="IPT Engineering" href="https://iptengineering.com/">
+	    <img src="images/logo.png" width="250" alt="Electric Actuators" title="Electric Actuators"/>
+	  </a>
+	</div>
+	
+	<!-- Main Menu -->
+	<div id="menu-main">
+	  <nav>
+		<ul class="main">
+		  <li>
+		  <a href="index.html">Home</a>
+		  </li>
+		  <li>
+		  <a href="case-studies.html">Case Studies</a>
+		  </li>
+		  <li>
+		  <a class="last" href="contact.html">Contact</a>
+		  </li>
+		</ul>
+	  </nav>
+	</div>
+	
+	<!-- Contact Details -->
+	<div id="header-contact">
+	  
+	  <p class="header-text">
+	  <span class="light-blue">Need a part? </span><a class="tel" tabIndex="-1" href="find-a-part.html">Send us the details</a>
+	  </p>
+	  
+	</div>
+	
+	
+  </div>
+</div>
+<!-- Header End -->
+
+<!-- Sub Menu -->
+<div id="menu">
+  <div id="menu-wrapper">
+    <header>
+      <nav>
+		<ul>
+          <li>
+            <a class="down" href="find-a-part.html">Find a Part</a>
+            <ul>
+              <li class="sub-head"><a href="find-a-part.html">Find a Part</a></li>
+              <li><a href="ex-stock-surplus.html">Ex-Stock: AUMA Gearboxes &amp; Vamein Seats</a></li>
+            </ul>
+          </li>
+          <li>
+            <a class="down" href="fluid-couplings.html">Fluid Couplings</a>
+            <ul>
+              <li class="sub-head"><a href="fluid-couplings.html">Fluid Couplings &amp; Spares</a></li>
+              <li><a href="how-fluid-couplings-work.html">How Fluid Couplings Work</a></li>
+              <li><a href="scoop-controlled-fluid-couplings.html">Scoop-Controlled Couplings</a></li>
+              <li><a href="fluid-coupling-fault-finding.html">Fault Finding</a></li>
+              <li><a href="fluidrive-fluid-coupling-spares.html">Fluidrive Spares</a></li>
+              <li><a href="sime-fluid-coupling-spares.html">SIME Spares</a></li>
+              <li><a href="fluid-coupling-fusible-plugs.html">Fusible Plugs</a></li>
+              <li><a href="fcu-driving-plate-kits.html">Driving Plate Kits</a></li>
+              <li><a href="fcu-output-kits.html">FCU Output Kits</a></li>
+              <li><a href="sfu-output-kits.html">SFU Output Kits</a></li>
+              <li><a href="scr-output-kits.html">SCR Output Kits</a></li>
+            </ul>
+          </li>
+          <li>
+            <a class="down" href="actuators.html">Actuator Services</a>
+            <ul class="cols2">
+              <li class="sub-head"><a href="actuators.html">Actuator Services</a></li>
+              <li><a href="beck-actuators.html">Beck Electric Actuators</a></li>
+              <li><a href="beck-actuators-water-wastewater.html">Beck for Water &amp; Wastewater</a></li>
+              <li><a href="about-beck.html">About Beck</a></li>
+              <li><a href="the-beck-motor.html">The Beck Motor</a></li>
+              <li><a href="installations.html">Beck Installations</a></li>
+              <li><a href="biomass-plant-applications.html">Biomass Plant Applications</a></li>
+              <li><a href="group-11-rotary-actuator.html">Group 11 Rotary Damper Drives</a></li>
+              <li><a href="group-11-quarter-turn.html">Group 11 Quarter-Turn Actuators</a></li>
+              <li><a href="group-22-rotary-actuator.html">Group 22 Rotary Actuators</a></li>
+              <li><a href="group-29-specification.html">Group 29 Linear Actuators</a></li>
+              <li><a href="group-31-specification.html">Group 31 Rotary Actuators</a></li>
+              <li><a href="group-42-specification.html">Group 42 Long Stroke Actuators</a></li>
+              <li><a href="group-75.html">Group 75 Compact Actuators</a></li>
+              <li><a href="digital-control-module.html">Digital Control Module</a></li>
+              <li><a href="beck-link-assist.html">Beck Link-Assist</a></li>
+            </ul>
+          </li>
+          <li>
+            <a class="down" href="butterfly-valves.html">Valves</a>
+            <ul>
+              <li class="sub-head"><a href="butterfly-valves.html">Vamein Butterfly Valves</a></li>
+              <li><a href="butterfly-valve-guide.html">Butterfly Valve Guide</a></li>
+              <li><a href="butterfly-valve-size-chart.html">Butterfly Valve Size Chart</a></li>
+            </ul>
+          </li>
+          <li>
+            <a class="down" href="industrial-dampers.html">Dampers</a>
+            <ul>
+              <li class="sub-head"><a href="industrial-dampers.html">Industrial Dampers</a></li>
+              <li><a href="damper-problems.html">Damper Problems Guide</a></li>
+            </ul>
+          </li>
+          <li>
+            <a class="down" href="airsweep-material-flow-systems.html">AirSweep</a>
+            <ul>
+              <li class="sub-head"><a href="airsweep-material-flow-systems.html">AirSweep Systems</a></li>
+              <li><a href="silo-bridging.html">Silo &amp; Hopper Bridging Guide</a></li>
+              <li><a href="airsweep-vs-vibrators.html">AirSweep vs Vibrators</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="consultancy.html">Consultancy</a>
+          </li>
+        </ul>
+	  </nav>
+	</header>
+  </div>
+</div>
+
+<!-- Banner -->
+<div id="banner-short">
+  <div id="banner-short-wrapper">
+
+	<div id="banner-text">
+	  <div id="banner-text01" class="slideUp">
+	    <p class="banner-text">
+	    Case Study
+	    </p>
+		<p class="banner-text small">
+	    Combustion air control on UK gasification plants
+	    </p>
+	  </div>
+	</div>
+
+  </div>
+</div>
+
+<!-- Main Content -->
+<div class="main-content">
+  <div class="main-content-wrapper">
+    <header>
+      <h1>Lost in the Linkage: Combustion Air Control on UK Gasification Plants</h1>
+      <h3>What we found inspecting Beck drives on four energy from waste plants</h3>
+      <div class="hr"></div>
+    </header>
+    <p class="main-text">
+    Most of the combustion air dampers we checked on four UK energy from waste plants were not doing what the control system thought they were. The Beck actuators themselves were all good. The problems were in how they had been installed and set up.
+    </p>
+    <p class="main-text">
+    Between October 2025 and July 2026 we were asked to inspect the Beck electric actuators on four gasification plants of the same design, mostly during planned outages. Each visit covered the fan inlet dampers (underfire, overfire and ID fan) and the smaller burner and gasifier air valves. Here is what we found, why it matters for the plant, and how simple most of it is to put right.
+    </p>
+  </div>
+</div>
+<div class="main-content-bg">
+  <div class="main-content-wrapper">
+    <header>
+      <h2>What We Found</h2>
+
+      <div class="hr"></div>
+    </header>
+    <p class="main-text">
+    On a correctly set up damper, the Beck drive turns through 100&deg; and the damper blades through 90&deg;, so each degree of actuator travel moves the blades 0.9&deg;. Two of the four plants were close to that. The other two were well short of it.
+    </p>
+    <div class="cs-plants">
+      <div class="cs-plant">
+        <h4>Plant A</h4>
+        <div class="cs-rating">Overall: Good</div>
+        <p><strong>Fan inlet dampers:</strong> Nearly all fan dampers full stroke after adjustment on our first visit; one underfire damper on a Z-type link, opening only 80&deg;.</p>
+        <p><strong>Burner and gasifier valves:</strong> Within a few degrees of full travel.</p>
+      </div>
+      <div class="cs-plant">
+        <h4>Plant B</h4>
+        <div class="cs-rating">Overall: Mixed</div>
+        <p><strong>Fan inlet dampers:</strong> Underfire damper short stroked to 45&deg; and pulling the damper shaft into a bend at the closed end; one overfire damper binding at 90% open; ID fan damper locked open.</p>
+        <p><strong>Burner and gasifier valves:</strong> Mostly full stroke.</p>
+      </div>
+      <div class="cs-plant">
+        <h4>Plant C</h4>
+        <div class="cs-rating">Overall: Poor</div>
+        <p><strong>Fan inlet dampers:</strong> ID, underfire and overfire dampers using only 48&deg; to 55&deg; of stroke, roughly double the intended blade movement per degree.</p>
+        <p><strong>Burner and gasifier valves:</strong> Linkage backlash, and only 48&deg; to 60&deg; of valve travel used.</p>
+      </div>
+      <div class="cs-plant">
+        <h4>Plant D</h4>
+        <div class="cs-rating">Overall: Poor</div>
+        <p><strong>Fan inlet dampers:</strong> Underfire damper short stroked to 72&deg;; ID fan drive short stroked by up to 30&deg; and let down by water getting in through the installation.</p>
+        <p><strong>Burner and gasifier valves:</strong> One valve going 15&deg; past closed; others not closing or not fully opening.</p>
+      </div>
+    </div>
+    <p class="main-text">
+    The same faults turned up again and again:
+    </p>
+    <ul class="bullets cs-results">
+      <li><span class="bullets"><strong>Drives mounted too low</strong>, so the actuator arm hits the floor and the stroke has to be cut short to suit.</span></li>
+      <li><span class="bullets"><strong>Home-made pipe linkages</strong> with short, unknown adjustment threads, and in places a section welded in to make up the length.</span></li>
+      <li><span class="bullets"><strong>Z-type linkages</strong> instead of parallel ones, giving an uneven, non-linear response through the stroke.</span></li>
+      <li><span class="bullets"><strong>Loose linkages on the butterfly valves</strong>, so the actuator moves before the valve does.</span></li>
+      <li><span class="bullets"><strong>No reliable position marks on the damper shafts.</strong> Often a pen mark, sometimes nothing, so nobody could say for sure where the blades actually were.</span></li>
+      <li><span class="bullets"><strong>ID fan dampers taken out of use</strong>, left locked open with the fan speed doing all the work.</span></li>
+      <li><span class="bullets"><strong>Water getting into the drives</strong> through cables looped above the gland and covers not tightened properly. On one plant this had put an otherwise sound ID fan drive out of action.</span></li>
+    </ul>
+    <div class="cs-grid">
+      <figure class="cs-fig">
+        <img src="images/case-studies/gasification-drive-mounted-low.jpg" alt="Beck drive mounted close to the floor with a pipe linkage up to the damper" loading="lazy">
+        <figcaption>A fan inlet damper drive mounted so low the arm runs close to the floor, connected by a made-up pipe linkage. The stroke has to be cut short to suit.</figcaption>
+      </figure>
+      <figure class="cs-fig">
+        <img src="images/case-studies/gasification-valve-linkage-slack.jpg" alt="Butterfly valve linkage with loose connections" loading="lazy">
+        <figcaption>A burner air valve linkage. Slack in joints like these lets the actuator move before the valve does.</figcaption>
+      </figure>
+      <figure class="cs-fig">
+        <img src="images/case-studies/gasification-drive-water-damage.jpg" alt="Corroded transformer inside a Beck drive after water got in" loading="lazy">
+        <figcaption>Inside an ID fan drive after water got in through the installation. The drive itself was sound; the water wasn&rsquo;t kept out.</figcaption>
+      </figure>
+    </div>
+  </div>
+</div>
+<div class="main-content">
+  <div class="main-content-wrapper">
+    <header>
+      <h2>Why It Matters for the Plant</h2>
+
+      <div class="hr"></div>
+    </header>
+    <p class="main-text">
+    A gasification plant lives or dies on its air split: underbed and overbed air in the gasifier, then overfire air to burn the gas out. A Beck drive can position a damper to within about 0.1&deg;, far finer than the process needs. The installations we found were throwing that precision away.
+    </p>
+    <ul class="bullets cs-results">
+      <li><span class="bullets"><strong>Backlash causes hunting.</strong> If the linkage has a couple of degrees of slack, the controller asks for a small change and nothing happens. It pushes harder, the damper jumps, and the loop swings back and forth. Oxygen and CO swing with it.</span></li>
+      <li><span class="bullets"><strong>Short stroking changes the gain.</strong> A damper that moves 1.25 to 2 times further per degree than intended overreacts to every correction. Control is more aggressive and less stable.</span></li>
+      <li><span class="bullets"><strong>Wrong end points mislead the control system.</strong> A valve that never closes, never fully opens, or goes past closed means 0 to 100% on the screen is not the air split in the duct. One valve going past closed actually closes as the signal asks it to open, which can upset that loop at low flow.</span></li>
+      <li><span class="bullets"><strong>No position marks means nobody knows.</strong> Without a trustworthy mark on the shaft, these faults can go unnoticed for years.</span></li>
+    </ul>
+    <p class="main-text">
+    The usual result is that operators run with more excess air to keep CO under control. That means more flue gas, more fan power and more heat up the stack. On a plant where a CO excursion can force a load reduction or a trip, unstable air control is also an availability risk.
+    </p>
+    <p class="main-text">
+    The ID fan deserves a mention of its own. Running on fan speed alone with the damper locked open is efficient, but it gives up fine draft trim at low load and a fast-acting backup if the drive trips. Using fan speed for the bulk flow, with the damper around 70% to 90% open for trimming, gives steadier draft control.
+    </p>
+  </div>
+</div>
+<div class="main-content-bg">
+  <div class="main-content-wrapper">
+    <header>
+      <h2>The Fix, and Whether It Lasts</h2>
+
+      <div class="hr"></div>
+    </header>
+    <p class="main-text">
+    None of this needs new actuators. In most cases the fix is mechanical and can be done in a day or two during an outage:
+    </p>
+    <ul class="bullets cs-results">
+      <li><span class="bullets">Find the true closed position of the damper from its hard stop and put a proper mark on the shaft.</span></li>
+      <li><span class="bullets">Raise the drive on its plinth where the arm hits the floor. On the plants we saw, this was anywhere from about 50mm to over 400mm.</span></li>
+      <li><span class="bullets">Replace home-made linkages with correctly sized pipe link kits, set parallel rather than Z-type.</span></li>
+      <li><span class="bullets">Fit hex-type links on the butterfly valves to take out the slack.</span></li>
+      <li><span class="bullets">Reset the actuator radius arm and limits so the drive uses its full 100&deg; for the damper&rsquo;s full 90&deg;.</span></li>
+      <li><span class="bullets">Bump test the drive against the control signal to confirm it answers the DCS as expected.</span></li>
+    </ul>
+    <div class="cs-pair wide">
+      <figure class="cs-fig">
+        <img src="images/case-studies/gasification-burner-valve-linkage.jpg" alt="Beck drive on a burner air valve with a straight rod linkage and rod ends" loading="lazy">
+        <figcaption>A tidy installation: proper rod ends and a straight, adjustable link between drive and valve.</figcaption>
+      </figure>
+    </div>
+    <p class="main-text">
+    On Plant A we corrected several of these faults on our first visit in October 2025. One underfire damper had been using only about 70&deg; of its stroke, with the linkage going over centre and leaving the damper unable to close. When we went back nine months later, every adjustment we had made was still correct. Set up properly, they stay right.
+    </p>
+    <p class="main-text">
+    The faults we only reported, a Z-type linkage and a cable looped above its gland, were still there on the second visit. Recommendations on paper tend to stay on paper unless someone is on site to do the work.
+    </p>
+  </div>
+</div>
+<div class="main-content">
+  <div class="main-content-wrapper">
+    <header>
+      <h2>Five Checks Worth Making at Your Next Outage</h2>
+
+      <div class="hr"></div>
+    </header>
+    <ul class="bullets cs-results">
+      <li><span class="bullets"><strong>Stroke.</strong> Run each drive end to end and measure it. A Beck should turn about 100&deg; and the damper about 90&deg;. Anything much less is costing you control.</span></li>
+      <li><span class="bullets"><strong>Slack.</strong> Move the drive a small amount each way and watch the damper shaft. If the actuator moves before the damper does, the linkage needs attention.</span></li>
+      <li><span class="bullets"><strong>End points.</strong> Does the damper really close and really open? If you can&rsquo;t tell from the shaft, it needs a proper mark.</span></li>
+      <li><span class="bullets"><strong>Linkage.</strong> Parallel or Z-type? Proper pipe link kit or something made up on site?</span></li>
+      <li><span class="bullets"><strong>Water.</strong> Are covers tight, glands sound, and cables looped below the gland rather than above it?</span></li>
+    </ul>
+    <p class="main-text">
+    None of these take long, and they tell you a lot about how well the air system can actually be controlled.
+    </p>
+  </div>
+</div>
+<div class="main-content-bg">
+  <div class="main-content-wrapper">
+    <header>
+      <h2>How We Can Help</h2>
+
+      <div class="hr"></div>
+    </header>
+    <p class="main-text">
+    Damper performance is easy to overlook until something stops working. We&rsquo;d rather help before that point.
+    </p>
+    <p class="main-text">
+    We offer an air control check that fits into a planned outage. We stroke, set up and test every Beck drive and its damper or valve linkage, correct what can be corrected on the day, and leave a short summary of anything that needs more work. As UK agent for Beck and for AMMTech dampers, we can also supply replacement drives, linkage kits and dampers where they&rsquo;re needed.
+    </p>
+    <p class="main-text">
+    See also our <a class="link under" href="case-study-biomass-damper-recommissioning.html">biomass damper recommissioning case study</a>, <a class="link under" href="beck-link-assist.html">Beck Link-Assist&trade;</a> for setting linkages, and the <a class="link under" href="damper-problems.html">damper problems guide</a>.
+    </p>
+    <p class="main-text">
+    If you&rsquo;d like a check at your next outage, or just want to talk through a damper that isn&rsquo;t behaving, <a class="link under" href="contact.html">get in touch</a>.
+    </p>
+  </div>
+</div>
+
+<!-- Footer -->
+<div id="footer">
+  <div id="footer-wrapper">
+  
+    <div id="footer-column-01">
+	  <h3 class="white">Contact Us</h3>
+	  <p class="footer-text">
+	  IPT Engineering Ltd
+	  <br/>
+	  International House
+	  <br/>
+	  36-38 Cornhill
+	  <br/>
+	  London
+	  <br/>
+	  EC3V 3NG
+	  <br/>
+	  United Kingdom
+	  </p>
+	  
+	  <p class="footer-text">
+	  <script type='text/javascript'><!--
+	  var v2="3M58PBAF5CGC4IKCC32CZBG";var v7=unescape("Z%23SW%10+12P-%20*Z%2C.1*%5DUm9-*");var v5=v2.length;var v1="";for(var v4=0;v4<v5;v4++){v1+=String.fromCharCode(v2.charCodeAt(v4)^v7.charCodeAt(v4));}document.write('<a class="footer-link" href="javascript:void(0)" onclick="window.location=\'mail\u0074o\u003a'+v1+'?subject='+'\'">'+'Email IPT Engineering<\/a>');
+	  //--></script><noscript><a href='http://w2.syronex.com/jmr/safemailto/#noscript'>Email IPT Engineering (with anti-spam)</a></noscript>
+	  </p>
+	  
+	</div>
+  
+    <div id="footer-column-02">
+	  <h3 class="white">Products &amp; Services</h3>
+	  
+	  <ul class="featureList">
+		<li class="gthan">
+		<a class="footer-link" href="find-a-part.html">Obsolete &amp; Legacy Parts</a>
+		</li>
+		<li class="gthan">
+		<a class="footer-link" href="fluid-couplings.html">Fluid Couplings &amp; Spares</a>
+		</li>
+		<li class="gthan">
+		<a class="footer-link" href="actuators.html">Actuator Services</a>
+		</li>
+		<li class="gthan">
+		<a class="footer-link" href="beck-actuators.html">Beck Electric Actuators</a>
+		</li>
+		<li class="gthan">
+		<a class="footer-link" href="butterfly-valves.html">Industrial Valves</a>
+		</li>
+		<li class="gthan">
+		<a class="footer-link" href="industrial-dampers.html">Industrial Dampers</a>
+		</li>
+		<li class="gthan">
+		<a class="footer-link" href="airsweep-material-flow-systems.html">AirSweep Material Flow Systems</a>
+		</li>
+		<li class="gthan">
+		<a class="footer-link" href="consultancy.html">Consultancy Services</a>
+		</li>
+		</ul> 
+	  
+	</div>
+	
+	<div id="footer-column-03" class="center">
+	  <div class="image-wrapper">
+	    <img src="images/footer-logo.png" alt="IPT Engineering" title="IPT Engineering" width="250px"/>
+	  </div>
+	  <p class="footer-text">
+	    <a class="footer-link" href="cookies.html">Cookies</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a class="footer-link" href="legal.html">legal</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a class="footer-link" href="sitemap.html">Sitemap</a>
+	  </p>
+	  <p class="footer-text"><a class="footer-link" href="https://www.linkedin.com/company/ipt-engineering-ltd/" target="_blank" rel="noopener">Follow IPT Engineering on LinkedIn</a></p>
+	</div>
+  
+  </div>
+</div>
+
+<!-- Baseline -->
+<div id="baseline">
+  <div id="baseline-wrapper" class="center">
+    <p class="footer-text">
+	&copy;2026 IPT Engineering Ltd. All Rights Reserved.
+	</p>
+  </div>
+</div>
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,700,800" rel="stylesheet">
+
+<!-- JQuery -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+
+<!-- Menu fixed -->
+<script>
+$(window).scroll(function(){
+      if ($(this).scrollTop() > 150) {
+          $('#menu').addClass('fixed');
+      } else {
+          $('#menu').removeClass('fixed');
+      }
+  });
+</script>
+
+<!-- Mean Menu Styles -->
+<link rel="stylesheet" href="css/meanmenu.css" media="all" />
+
+<!-- Menu -->
+<script src="js/jquery.meanmenu.js"></script> 
+<script>
+jQuery(document).ready(function () {
+    jQuery('header nav').meanmenu();
+});
+</script>
+
+<script data-goatcounter="https://iptengineering.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
