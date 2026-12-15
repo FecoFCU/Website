@@ -90,6 +90,20 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 .cs-card:hover{border-color:#036}
 @media (max-width:700px){.cs-grid{grid-template-columns:1fr 1fr}.cs-pair{gap:10px}}
 @media (max-width:440px){.cs-grid{grid-template-columns:1fr}}
+.enq-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 20px;margin:20px 0}
+.enq-grid label{display:block;margin-bottom:5px;font-family:'Open Sans',sans-serif;font-size:.9em;font-weight:bold;color:#036}
+.enq-grid label span{color:#b3261e}
+.enq-grid select,.enq-grid input,.enq-grid textarea{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid #c8ced6;border-radius:3px;background:#fff;font-family:'Open Sans',sans-serif;font-size:.95em;color:#222}
+.enq-actions a{display:inline-block;margin:4px 8px 4px 0;padding:12px 20px;border-radius:3px;color:#fff!important;text-decoration:none;font-family:'Open Sans',sans-serif;font-weight:bold}
+.enq-email{background:#036}.enq-wa{background:#25a35a}.enq-actions a.enq-copy{background:none;color:#036!important;text-decoration:underline;padding:12px 4px}
+.enq-msg{display:none;color:#b3261e;font-family:'Open Sans',sans-serif;margin:8px 0}
+.enq-form fieldset{border:0;padding:0;margin:0}
+.quick-quote-title{margin:0;color:#036;font-size:1.15em}
+.quick-quote .enq-grid{margin:12px 0}
+.quick-quote .enq-grid label span{display:inline;margin:0;font-size:1em;color:#b3261e}
+.quick-quote form legend{position:absolute;left:-9999px}
+@media (max-width:900px){.enq-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.enq-grid{grid-template-columns:1fr}}
 </style>
 <link media="screen" rel="stylesheet" href="css/menu-dropdown.css"/>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://iptengineering.com/"}, {"@type": "ListItem", "position": 2, "name": "Fluid Couplings", "item": "https://iptengineering.com/fluid-couplings.html"}, {"@type": "ListItem", "position": 3, "name": "Fluid Coupling Fusible Plugs", "item": "https://iptengineering.com/fluid-coupling-fusible-plugs.html"}]}</script>
@@ -253,6 +267,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <p class="main-text">
     IPT Engineering supplies fusible plugs for <a class="link under" href="fluidrive-fluid-coupling-spares.html">Fluidrive</a>, Vulcan Sinclair and Pembril couplings, and made-to-order plugs for <a class="link under" href="sime-fluid-coupling-spares.html">SIME</a> couplings.
     </p>
+    <div class="price-cta quick-quote">
+      <h3 class="quick-quote-title">Need fusible plugs? Ask for a price</h3>
+      <span>Tell us the coupling and how many plugs you need. We will confirm the right plug, price and delivery.</span>
+      <form class="enq-form" data-subject="Fusible plug enquiry" onsubmit="return false">
+        <fieldset><legend>Fusible plugs</legend><div class="enq-grid"><div><label for="fp-coupling">Coupling make and size <span>*</span></label><input id="fp-coupling" type="text" placeholder="From the nameplate" data-label="Coupling make and size" data-required></div><div><label for="fp-use">Application</label><select id="fp-use" data-label="Application"><option value="">Select…</option><option>Surface</option><option>Underground</option><option>Not sure</option></select></div><div><label for="fp-qty">Quantity</label><input id="fp-qty" type="text" placeholder="e.g. 4" data-label="Quantity"></div><div><label for="fp-temp">Temperature stamped on old plug</label><input id="fp-temp" type="text" placeholder="If known" data-label="Temperature on old plug"></div><div><label for="fp-name">Name / company</label><input id="fp-name" type="text" placeholder="Your name and company" data-label="Name / company"></div><div><label for="fp-contact">Email or phone <span>*</span></label><input id="fp-contact" type="text" placeholder="So we can reply" data-label="Email or phone" data-required></div></div></fieldset>
+        <p class="enq-msg"></p>
+        <div class="enq-actions"><a class="enq-email" href="#">Send by email</a><a class="enq-wa" href="#">Send by WhatsApp</a><a class="enq-copy" href="#">Or copy the details</a></div>
+      </form>
+    </div>
   </div>
 </div>
 <div class="main-content-bg">
@@ -467,6 +490,7 @@ jQuery(document).ready(function () {
 });
 </script>
 
+<script src="js/enquiry-form.js"></script>
 <script data-goatcounter="https://iptengineering.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
